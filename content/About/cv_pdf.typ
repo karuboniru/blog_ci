@@ -32,7 +32,7 @@
 == Education
 #chiline()
 
-*Tsung-Dao Lee Institute* #h(1fr) 2026/07 -- Expected 2026/09 \
+*Tsung-Dao Lee Institute* #h(1fr) 2026/07 -- 2026/10 \
 Visiting Fellow #h(1fr) Shanghai, China 
 
 *University of Warwick* #h(1fr) 2023/06 -- 2024/05, 2025/08 - 2026/05 \
