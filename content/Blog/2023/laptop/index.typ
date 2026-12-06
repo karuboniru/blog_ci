@@ -32,10 +32,10 @@
 #figure(
   caption: [外观与接口],
   [
-    #html.img(src: "https://cdn.yanqiyu.info/laptop/photo_2023-03-09_12-01-27.jpg")
-    #html.img(src: "https://cdn.yanqiyu.info/laptop/photo_2023-03-09_12-01-26.jpg")
-    #html.img(src: "https://cdn.yanqiyu.info/laptop/photo_2023-03-09_12-01-24.jpg")
-    #html.img(src: "https://cdn.yanqiyu.info/laptop/photo_2023-03-09_12-01-23.jpg")
+    #html.img(src: "https://cdn.niconi.org/laptop/photo_2023-03-09_12-01-27.jpg")
+    #html.img(src: "https://cdn.niconi.org/laptop/photo_2023-03-09_12-01-26.jpg")
+    #html.img(src: "https://cdn.niconi.org/laptop/photo_2023-03-09_12-01-24.jpg")
+    #html.img(src: "https://cdn.niconi.org/laptop/photo_2023-03-09_12-01-23.jpg")
   ],
 )
 
@@ -125,5 +125,5 @@ if [ $battery_status -eq 1 ]; then
 
 #figure(
   caption: [Gnome 将设备的固件行为标记为安全],
-  html.img(src: "https://cdn.yanqiyu.info/gnome.png"),
+  html.img(src: "https://cdn.niconi.org/gnome.png"),
 )

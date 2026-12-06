@@ -24,9 +24,9 @@
 #figure(
   caption: [WSLg 中的图形应用与 GPU 加速效果],
   [
-    #html.img(src: "https://cdn.yanqiyu.info/20210701201430.jpg")
-    #html.img(src: "https://cdn.yanqiyu.info/20210701201429.jpg")
-    #html.img(src: "https://cdn.yanqiyu.info/20210701201422.jpg")
+    #html.img(src: "https://cdn.niconi.org/20210701201430.jpg")
+    #html.img(src: "https://cdn.niconi.org/20210701201429.jpg")
+    #html.img(src: "https://cdn.niconi.org/20210701201422.jpg")
   ],
 )
 

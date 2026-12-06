@@ -6,7 +6,7 @@
 #let post = (
   title: [我是来吹 Cloudflare Pages 的],
   date: datetime(year: 2021, month: 3, day: 6),
-  image-path: "https://cdn.yanqiyu.info/20210306115901.png",
+  image-path: "https://cdn.niconi.org/20210306115901.png",
   tag: ("瞎折腾", "记录"),
   comments: true,
 )
@@ -21,7 +21,7 @@
 
 #figure(
   caption: [Cloudflare Pages],
-  link("https://pages.dev/")[#html.img(src: "https://cdn.yanqiyu.info/20210306115901.png")],
+  link("https://pages.dev/")[#html.img(src: "https://cdn.niconi.org/20210306115901.png")],
 )
 
 突然发现 Cloudflare 的新静态网页托管服务结束了内测，变得可用。考虑到现在站点是 Github Pages + Cloudflare CDN 搭建，于是干脆一不做二不休换成 Cloudflare Pages 算了。 #strike[没有中间商赚差价] 我也不用粗暴的在每次 GitHub Actions 之后做一次缓存清除（以免 Cloudflare 缓存了旧的页面而没有及时更新）。
@@ -71,13 +71,13 @@
 另外 Cloudflare 的那个 Proxy 对于他们自己托管的页面不好使，可以看 #link("https://discord.com/channels/595317990191398933/789155108529111069/817438688555827280")[discord 聊天记录]，但是之后会修。还有些别的可能的坑可以看看#link("https://developers.cloudflare.com/pages/platform/known-issues")[已知问题]。
 
 = 关于网页跳转
-虽然 CloudFlare Page #link("https://developers.cloudflare.com/pages/platform/redirects")[提供一定的跳转功能]，但是这个跳转不能跨域名。于是想要做一个 `www.yanqiyu.info` 到 `yanqiyu.info` 的跳转就需要借助 Worker 来完成。新建一个 Worker 填入
+虽然 CloudFlare Page #link("https://developers.cloudflare.com/pages/platform/redirects")[提供一定的跳转功能]，但是这个跳转不能跨域名。于是想要做一个 `www.niconi.org` 到 `niconi.org` 的跳转就需要借助 Worker 来完成。新建一个 Worker 填入
 
 #figure(
   caption: [通过 Cloudflare Worker 将请求重定向到指定域名],
   [
 ```javascript
-const base = "https://yanqiyu.info"
+const base = "https://niconi.org"
 const statusCode = 302
 async function handleRequest(request) {  
   const url = new URL(request.url)  

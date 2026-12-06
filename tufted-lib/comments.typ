@@ -1,5 +1,5 @@
 #let waline-comments(
-  server-url: "https://waline.yanqiyu.info",
+  server-url: "https://waline.niconi.org",
 ) = {
   let script = "(() => {
     const css = document.createElement('link');

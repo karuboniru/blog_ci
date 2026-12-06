@@ -5,7 +5,7 @@
 #let post = (
   title: [在 WSL 2 下运行 Anbox],
   date: datetime(year: 2020, month: 3, day: 27),
-  image-path: "https://cdn.yanqiyu.info/20200404211503.webp",
+  image-path: "https://cdn.niconi.org/20200404211503.webp",
   tag: ("瞎折腾", "WSL", "Linux"),
   comments: true,
 )
@@ -139,7 +139,7 @@ ip rule add pref 32767 table local
 )
 
 = 效果
-#figure(html.img(src: "https://cdn.yanqiyu.info/20200404211503.webp"),
+#figure(html.img(src: "https://cdn.niconi.org/20200404211503.webp"),
   caption: [
     运行截图
   ]

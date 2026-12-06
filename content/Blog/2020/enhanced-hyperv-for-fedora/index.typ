@@ -46,9 +46,9 @@ PowerShell> Set-VM -VMName <your_vm_name> -EnhancedSessionTransportType HvSocket
 #figure(
   caption: [Fedora 虚拟机的 Hyper-V 增强会话效果],
   [
-    #html.img(src: "https://cdn.yanqiyu.info/20200822104108.png")
-    #html.img(src: "https://cdn.yanqiyu.info/20200822103957.png")
-    #html.img(src: "https://cdn.yanqiyu.info/20200822103919.png")
+    #html.img(src: "https://cdn.niconi.org/20200822104108.png")
+    #html.img(src: "https://cdn.niconi.org/20200822103957.png")
+    #html.img(src: "https://cdn.niconi.org/20200822103919.png")
   ],
 )
 

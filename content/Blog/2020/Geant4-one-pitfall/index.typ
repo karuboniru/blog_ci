@@ -22,7 +22,7 @@
 
 #figure(
   caption: [最初得到的能量沉积直方图],
-  html.img(src: "https://cdn.yanqiyu.info/20200506185055.png"),
+  html.img(src: "https://cdn.niconi.org/20200506185055.png"),
 )
 
 它不正常, 一个质子行进的 $frac(upright(d) E, upright(d) x)$ 作图应该表现为单峰结构: #link("https://en.wikipedia.org/wiki/Bragg_peak")[Bragg Peak]. 但是可以看到在$x = 5 thin upright(c m)$ 上出现一个峰值.
@@ -35,8 +35,8 @@ OK, 出现了问题就去找问题.
 #figure(
   caption: [提示模拟结果存在不一致的步长分布],
   [
-    #html.img(src: "https://cdn.yanqiyu.info/20200513163759.png")
-    #html.img(src: "https://cdn.yanqiyu.info/20200513163953.png")
+    #html.img(src: "https://cdn.niconi.org/20200513163759.png")
+    #html.img(src: "https://cdn.niconi.org/20200513163953.png")
   ],
 )
 
@@ -94,7 +94,7 @@ void SteppingAction::UserSteppingAction(const G4Step* step)
 
 #figure(
   caption: [随机化沉积位置后修正的直方图],
-  html.img(src: "https://cdn.yanqiyu.info/20200510175013.png"),
+  html.img(src: "https://cdn.niconi.org/20200510175013.png"),
 )
 
 修好了, 美妙.

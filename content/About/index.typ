@@ -29,4 +29,4 @@ In case you need my GPG key: `0x65F2DF12`
 
 这个博客本身是基于 #link("https://github.com/Yousa-Mirage/Tufted-Blog-Template")[Tufted-Blog-Template]，相关代码可以在 #link("https://github.com/karuboniru/blog_ci")[GitHub] 上看到，博客的页面托管是 Cloudflare Pages，文章的仓库和主题单列。评论系统是 #link("https://github.com/walinejs/waline")[Waline]，评论使用的邮箱我保证不会用于发送回复通知邮件之外的目的。评论区也可以用 GitHub 登陆。评论系统比较卡轻喷。
 
-评论系统可以注册，在 #link("https://waline.yanqiyu.info/ui/")[后台] 可以管理自己的信息。
+评论系统可以注册，在 #link("https://waline.niconi.org/ui/")[后台] 可以管理自己的信息。

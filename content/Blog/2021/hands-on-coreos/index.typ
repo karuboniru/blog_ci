@@ -196,7 +196,7 @@ butane fcos.fcc
 
 #figure(
   caption: [Vultr 的 Fedora CoreOS 部署界面],
-  html.img(src: "https://cdn.yanqiyu.info/20210506233322.png"),
+  html.img(src: "https://cdn.niconi.org/20210506233322.png"),
 )
 
 把上面的 `butane fcos.fcc` 的输出粘贴到框框里面。然后按需修改配置，选择 `Deploy Now` 就完成了部署。记下 ip 配置好客户端就能用了。

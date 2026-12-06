@@ -23,7 +23,7 @@
 = 事件发生
 我正在喝着酒儿唱着歌儿，顺便解压一些之前下载的同人音声。突然，解压程序报I/O错误，然后退出。意识到什么地方不对的我直接 `dmesg`，结果看到吓人的一片红
 
-#figure(html.img(src: "https://cdn.yanqiyu.info/202208102142686.png"),
+#figure(html.img(src: "https://cdn.niconi.org/202208102142686.png"),
   caption: [
     你就说吓不吓人吧
   ]

@@ -40,7 +40,7 @@ GPT 一看报告，炸了，告诉我，`passt` 的执行上下文刚刚切换�
 
 我一看，说得也有道理，于是想要确认一下影响面，但是这时候 GPT 不乐意了：
 #figure(
-  html.img(src: "https://cdn.yanqiyu.info/2026/10/17/%E6%88%AA%E5%9B%BE%202026-10-01%2000-23-19.png"),
+  html.img(src: "https://cdn.niconi.org/2026/10/17/%E6%88%AA%E5%9B%BE%202026-10-01%2000-23-19.png"),
   caption:[我 GPT 见不得网络攻击，再见了您嘞]
 )
 没招了，切换回 `deepseek`，让它先给我准备一个 `passt` 约等于 `sleep +inf` 的镜像，我手动到 `/proc` 一看——果然，对应进程有完整的 root 权限，不过因为当前根目录已经切换到了容器的根目录，很多坏事似乎做不了，需要仔细地琢磨怎么借助这个权限逃逸出去。于是把任务交给了 `deepseek`，我开始给 #link("https://github.com/containers/crun")[`crun`] 写#link("https://github.com/containers/crun/security/advisories/GHSA-5f8q-v9f3-rhvj")[漏洞报告]。

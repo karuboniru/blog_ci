@@ -105,7 +105,7 @@ To begin using Waydroid.
 
 #html.hr()
 
-#figure(html.img(src: "https://cdn.yanqiyu.info/20211025232040.png"),
+#figure(html.img(src: "https://cdn.niconi.org/20211025232040.png"),
   caption: [
     Playing Arknights via Waydroid
   ]

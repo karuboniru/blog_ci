@@ -8,7 +8,7 @@
   canonical-url: "",
 ) = {
   html.meta(name: "generator", content: "Typst")
-  html.link(rel: "icon", href: "https://cdn.yanqiyu.info/2026/08/24/logo.webp")
+  html.link(rel: "icon", href: "https://cdn.niconi.org/2026/08/24/logo.webp")
 
   if type(date) == datetime {
     html.meta(name: "date", content: date.display())

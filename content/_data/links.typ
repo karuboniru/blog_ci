@@ -2,14 +2,14 @@
 /// (title: "名称", url: "https://example.com", intro: "简介", avatar: "https://example.com/avatar.png"),
 #let owner = (
   title: "Karuboniru's Blog",
-  url: "https://yanqiyu.info",
-  avatar: "https://yanqiyu.info/img/avatar.webp",
+  url: "https://niconi.org",
+  avatar: "https://niconi.org/img/avatar.webp",
   intro: "就是个学物理的，懂个屁的计算机",
 )
 
 #let links = (
   (title: "Hello Bibiu", url: "https://www.bibiu.cc", intro: "A student"),
-  (title: "未来遗迹", url: "https://www.ruin-of-future.online/", intro: "欢迎来到 未来遗迹", avatar: "https://cdn.yanqiyu.info/20200405155121.png"),
+  (title: "未来遗迹", url: "https://www.ruin-of-future.online/", intro: "欢迎来到 未来遗迹", avatar: "https://cdn.niconi.org/20200405155121.png"),
   (title: "倚窗，听雨 - Coelacanthus' blog", url: "https://blog.coelacanthus.moe/", intro: "凡人难以承受生活的全部真相，于是他们各执一端。"),
   (title: "Endle's Blog", url: "https://endle.github.io/", intro: "Fedora / Firefox / Wine User. 统计学萌新"),
   (title: "zhullyb's Blog", url: "https://zhul.in/", intro: "竹林里有冰的博客", avatar: "https://static.031130.xyz/avatar.webp"),

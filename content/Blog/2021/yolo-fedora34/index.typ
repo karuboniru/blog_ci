@@ -6,7 +6,7 @@
 #let post = (
   title: [莽一把，升级 Fedora 34],
   date: datetime(year: 2021, month: 3, day: 15),
-  image-path: "https://cdn.yanqiyu.info/20210315111708.png",
+  image-path: "https://cdn.niconi.org/20210315111708.png",
   tag: ("瞎折腾", "Linux"),
   comments: true,
 )
@@ -46,7 +46,7 @@ sudo dnf system-upgrade reboot
 
 #figure(
   caption: [升级过程],
-  html.img(src: "https://cdn.yanqiyu.info/20210315113127.png"),
+  html.img(src: "https://cdn.niconi.org/20210315113127.png"),
 )
 
 平平稳稳的重启，祈祷不要翻车。
@@ -56,7 +56,7 @@ sudo dnf system-upgrade reboot
 
 #figure(
   caption: [Gnome 40 的活动概览],
-  html.img(src: "https://cdn.yanqiyu.info/20210315113321.png"),
+  html.img(src: "https://cdn.niconi.org/20210315113321.png"),
 )
 
 虽然比较浪费纵向空间，但是好看啊。
@@ -68,8 +68,8 @@ sudo dnf system-upgrade reboot
 #figure(
   caption: [Fedora 34 Beta 中尚未完整翻译的 Tour 与设置界面],
   [
-    #html.img(src: "https://cdn.yanqiyu.info/20210315113443.png")
-    #html.img(src: "https://cdn.yanqiyu.info/20210315113609.png")
+    #html.img(src: "https://cdn.niconi.org/20210315113443.png")
+    #html.img(src: "https://cdn.niconi.org/20210315113609.png")
   ],
 )
 
@@ -80,7 +80,7 @@ sudo dnf system-upgrade reboot
 
 #figure(
   caption: [升级后全部失效的 Gnome 扩展],
-  html.img(src: "https://cdn.yanqiyu.info/20210315114401.jpg"),
+  html.img(src: "https://cdn.niconi.org/20210315114401.jpg"),
 )
 
 好家伙，我的插件全部炸了。
