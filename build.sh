@@ -18,8 +18,8 @@ mkdir -p fonts
 cd fonts
 curl -s -L https://github.com/TrionesType/zhuque/releases/download/v0.212/ZhuqueFangsong-v0.212.zip -o ZhuqueFangsong.zip
 unzip ZhuqueFangsong.zip
-curl -s -L https://mirrors.ctan.org/fonts/fandol.zip -o fandol.zip
-unzip fandol.zip
+# curl -s -L https://mirrors.ctan.org/fonts/fandol.zip -o fandol.zip
+# unzip fandol.zip
 export TYPST_FONT_PATHS=$(pwd)
 cd ..
 
